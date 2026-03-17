@@ -1,0 +1,70 @@
+# Quick Summary for ZKTeco Support
+
+**Your System Specs (to include in support request):**
+
+```
+Windows Version:        Microsoft Windows 11 Pro N
+Build Number:           26200
+Architecture:           64-bit
+Processor:              [See your system]
+RAM:                    16 GB
+System Model:           H510M K V2
+
+PHP Version:            8.2.12 (64-bit)
+PHP Build:              Visual C++ 2019 x64
+XAMPP:                  Standard installation
+
+FPSensor SDK:           Version 6.0
+biokey.ocx:             Version 6.0.0.175
+Component:              ZKFPEngX.ZKFPEnrollment (COM ProgID)
+
+Error Code:             0x80004005 (E_FAIL)
+Problem:                DllRegisterServer failed during regsvr32
+```
+
+---
+
+## To Send Support Request
+
+1. **Copy this file:**
+   - `C:\xampp\htdocs\kiosk-system\ZKTECO_SUPPORT_REQUEST.md`
+
+2. **Email to ZKTeco:**
+   - support@zkteco.com (Global)
+   - support@zkusa.com (North America)
+   - support@zkteco.eu (Europe)
+
+3. **Subject Line:**
+   ```
+   [SUPPORT REQUEST] biokey.ocx COM Registration Error 0x80004005 - Windows 11 64-bit PHP Integration
+   ```
+
+4. **Include in Email:**
+   - The support request document
+   - Screenshot of Windows System Information
+   - Output of `php -i` (save as .txt)
+   - FPSensor SDK version number
+
+---
+
+## Files Created for You
+
+Located in: `C:\xampp\htdocs\kiosk-system\`
+
+1. **ZKTECO_SUPPORT_REQUEST.md** ← Send this to support
+2. **ZKTECO_CONTACT_GUIDE.md** ← Support contact info + email template
+3. **api/fingerprint_vbs.vbs** ← Alternative VBScript bridge (for testing later)
+4. **api/fingerprint_capture_improved.php** ← Enhanced PHP bridge (when SDK is fixed)
+
+---
+
+## Status
+
+✅ **System fully operational in demo mode**  
+⏳ **Awaiting ZKTeco support response**  
+📋 **All troubleshooting completed**  
+🔄 **Can switch to real fingerprints instantly once SDK works**
+
+---
+
+**Next Step:** Send `ZKTECO_SUPPORT_REQUEST.md` to ZKTeco support
